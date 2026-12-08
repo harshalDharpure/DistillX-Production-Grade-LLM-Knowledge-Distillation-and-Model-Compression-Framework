@@ -1,0 +1,16 @@
+{
+  "student": "Qwen/Qwen2.5-0.5B-Instruct",
+  "student_revision": "REPLACE_WITH_COMMIT_SHA",
+  "teacher": "Qwen/Qwen2.5-3B-Instruct",
+  "teacher_revision": "REPLACE_WITH_COMMIT_SHA",
+  "dataset": "artifacts/splits/train.jsonl",
+  "output": "artifacts/model",
+  "device": "cuda",
+  "epochs": 1,
+  "learning_rate": 0.00001,
+  "max_length": 512,
+  "alpha": 0.5,
+  "temperature": 2.0,
+  "direction": "forward",
+  "seed": 42
+}

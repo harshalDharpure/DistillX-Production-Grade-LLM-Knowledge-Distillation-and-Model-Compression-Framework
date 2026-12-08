@@ -1,0 +1,36 @@
+{
+  "experiment": "synthetic categorical forward KL",
+  "seed": 7,
+  "steps": 120,
+  "temperature": 2,
+  "alpha": 0.25,
+  "teacher_logits": [
+    2.0,
+    0.0,
+    -1.0
+  ],
+  "initial_logits": [
+    -0.07046689406673506,
+    -0.13966033043019924,
+    0.0603737892159415
+  ],
+  "final_logits": [
+    1.7200806230672283,
+    -0.5148338396304001,
+    -1.3550002187178236
+  ],
+  "initial_loss": 0.8885072208569359,
+  "final_loss": 0.03907614014264719,
+  "teacher_distribution": [
+    0.8437947344813395,
+    0.11419519938459448,
+    0.04201006613406605
+  ],
+  "student_distribution": [
+    0.8671619146837193,
+    0.09278743662710291,
+    0.040050648689177744
+  ],
+  "elapsed_seconds": 0.0007552000170107931,
+  "limitations": "Synthetic categorical example; not an LLM training or capability result."
+}

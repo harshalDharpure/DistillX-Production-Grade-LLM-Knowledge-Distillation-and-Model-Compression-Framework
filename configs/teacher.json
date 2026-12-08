@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "REPLACE_WITH_COMMIT_SHA",
+  "input": "experiments/examples.jsonl",
+  "output": "artifacts/generated.jsonl",
+  "device": "cuda",
+  "max_new_tokens": 128,
+  "samples": 1,
+  "temperature": 0,
+  "seed": 42
+}

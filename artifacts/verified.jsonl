@@ -1,0 +1,5 @@
+{"answer": "4", "group_id": "arithmetic-1", "prompt": "What is 2 + 2?", "response": "4", "verification": "verified"}
+{"answer": "1024", "group_id": "memory-1", "prompt": "How many bytes are in 1 KiB?", "response": "1024", "verification": "verified"}
+{"answer": "Time to first token", "group_id": "latency-1", "prompt": "What does TTFT stand for?", "response": "Time to first token", "verification": "verified"}
+{"answer": "8", "group_id": "arithmetic-2", "prompt": "What is 3 + 5?", "response": "9", "verification": "rejected"}
+{"group_id": "review-1", "prompt": "Explain quantization.", "response": "It reduces numerical precision.", "verification": "unverified"}
